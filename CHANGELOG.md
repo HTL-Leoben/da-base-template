@@ -1,3 +1,11 @@
+## [0.6.0](https://github.com/HTL-Leoben/da-base-template/compare/v0.5.0...v0.6.0) (2026-12-19)
+
+
+### Features
+
+* **docker:** new targets and support for older ones ([7e04ff8](https://github.com/HTL-Leoben/da-base-template/commit/7e04ff8600709466e423b34f5a3b3c960ad95652))
+* **jenkins:** rebuild jenkinsfile based on docker image ([21264c8](https://github.com/HTL-Leoben/da-base-template/commit/21264c8ce4c60531a2c1e5b529bf5a56d54a13e0))
+
 ## [0.5.0](https://github.com/HTL-Leoben/da-base-template/compare/v0.4.0...v0.5.0) (2025-10-04)
 
 
